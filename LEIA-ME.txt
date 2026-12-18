@@ -12,4 +12,3 @@ Escolha o bloco de 1 a 5. O primeiro vídeo do bloco abre como destaque. Para tr
 Página do visitante em http://127.0.0.1:8000/
 
 Para publicar na internet, use hospedagem Python com HTTPS, volume persistente em dados, espaço temporário para envios e limite de upload adequado no proxy. Defina SENHA no serviço e HOST=0.0.0.0 se necessário. PORT padrão 8000. Nunca exponha dados ou o diretório do projeto como pasta pública. Faça backup de dados. Os arquivos locais precisam ser migrados para o servidor ou enviados novamente no painel hospedado.
-Fundo animado de https://br.pinterest.com/pin/880313058401191476/ — confira a licença antes da publicação.
