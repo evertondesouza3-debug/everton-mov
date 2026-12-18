@@ -7,8 +7,8 @@ No macOS ou Linux, use python3 se necessário.
 Abra http://127.0.0.1:8000/admin em janela privada.
 Usuário admin. A senha é gerada no primeiro início em dados/senha.txt.
 Feche todas as janelas privadas para sair.
-A marca EVERTON.MOV já está incluída. Para substituir a assinatura do cabeçalho, envie um PNG. Salve nome e e-mail. Publique um MP4 H.264 com áudio AAC e capa JPG horizontal.
-Escolha o bloco de 1 a 5. O primeiro vídeo do bloco abre como destaque. Para trocar, use Tornar principal. Blocos vazios ficam ocultos. Os exemplos com imagens do Unsplash aparecem quando não há trabalhos.
+A marca EVERTON.MOV já está incluída. Para substituir a assinatura do cabeçalho, envie um PNG. Salve nome e e-mail. Publique um MP4 H.264 com áudio AAC e capa JPG vertical.
+Escolha o bloco de 1 a 5. O primeiro vídeo do bloco abre como destaque. Para trocar, use Tornar principal. Blocos vazios ficam ocultos. Os 17 trabalhos em docs/media estão incluídos na página. As alterações do painel ficam apenas no servidor Python.
 Página do visitante em http://127.0.0.1:8000/
 
 Para publicar na internet, use hospedagem Python com HTTPS, volume persistente em dados, espaço temporário para envios e limite de upload adequado no proxy. Defina SENHA no serviço e HOST=0.0.0.0 se necessário. PORT padrão 8000. Nunca exponha dados ou o diretório do projeto como pasta pública. Faça backup de dados. Os arquivos locais precisam ser migrados para o servidor ou enviados novamente no painel hospedado.

@@ -25,6 +25,10 @@ def headers(r):
     r.headers['X-Content-Type-Options']='nosniff'
     r.headers['X-Frame-Options']='DENY'
     return r
+@app.get('/portfolio-media/<name>')
+def portfolio_media(name):
+    return send_from_directory(root/'docs'/'media',name)
+
 @app.get('/media/<path:name>')
 def media(name):
     if name=="logo.png": return send_from_directory(data,name)
