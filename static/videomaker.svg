@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 342">
+<defs><linearGradient id="ink"><stop stop-color="#aa00ff"/><stop offset="1" stop-color="#ff00fa"/></linearGradient></defs>
+<path stroke="white" stroke-width="11" stroke-linejoin="round" fill="#0b0810" d="M36 284Q4 281 9 243L18 166Q21 131 57 135Q90 109 120 128Q154 95 184 115L267 96 260 53Q252 9 301 24Q333 -9 364 30Q419 19 397 83Q476 85 427 173Q470 220 414 237Q239 274 79 331Q14 350 36 284Z"/>
+<g transform="translate(40 167) rotate(-9) skewX(-13)" stroke="white" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M0 4 6 91 37 0 M51 7 34 84 M66 7 52 90Q115 41 90 12Q82 4 62 10 M132 8 111 9 94 84 120 77 M104 46 122 40 M159 13C141 -4 114 92 141 80C164 71 180 -3 157 8 M172 80 200 6 197 57 230 8 211 83 M225 79 260 8 257 82 M232 59 265 49 M288 8 269 78 M315 13 278 49 302 81 M353 10 331 13 311 83 338 77 M322 46 344 41 M367 12 350 80 M363 14Q415 -7 392 28L360 49 389 85"/>
+</g>
+<path d="M296 95 283 44 316 77 334 33 342 76 383 49 361 93Q326 81 296 95Z" fill="none" stroke="#cb00ff" stroke-width="9" stroke-linejoin="round"/>
+<path d="M54 307Q148 249 417 205Q433 208 410 217Q224 252 59 313L85 294Z" fill="url(#ink)"/>
+</svg>
