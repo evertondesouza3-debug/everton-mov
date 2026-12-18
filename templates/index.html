@@ -31,6 +31,10 @@ nav a:last-child:hover{background:#a019e8}
 .thumbs span{display:flex;align-items:end;background:linear-gradient(transparent 30%,#050109ef);padding:10px}
 .thumbs [aria-pressed=true]:after{top:7px;bottom:auto}
 @media(max-width:780px){.screen{height:auto;aspect-ratio:9/16;max-height:69svh;width:100%}.thumbs{gap:6px}.thumbs button{aspect-ratio:9/16}.thumbs span{font-size:11px;padding:5px}.thumbs [aria-pressed=true]:after{display:none}.cover{padding-bottom:22px}header nav{margin:18px auto 10px}}
+.thumbs img{object-position:50% 32%}
+.thumbs span{background:linear-gradient(transparent 52%,#040109e6);text-shadow:0 1px 4px #000}
+@media(min-width:781px){.thumbs button{aspect-ratio:1.05}}
+@media(max-width:780px){.thumbs span{font-size:clamp(8px,2.52vw,12px);padding:6px 2px;justify-content:center;letter-spacing:-.2px}}
 </style><link rel="icon" href="/static/emblema.svg">{% if admin %}<aside><h2>Meu portfólio</h2><a href="/">Ver página ↗</a>
 <form><label>Logo em PNG<input type=file name=logo required accept="image/png"></label><button>Salvar logo</button></form><form><label>Nome ou marca<input name=name required maxlength=32 value="{{profile.name}}"></label><label>E-mail de contato<input name=email type=email required value="{{profile.email}}"></label><button class=pill>Salvar perfil</button></form>
 <form><b>Novo trabalho</b><input required name=title placeholder="Título do projeto" maxlength=60><label>Bloco <select name=category>{% for n in range(1,6) %}<option>{{n}}</option>{% endfor %}</select></label><label><input type=checkbox name=primary> Usar como vídeo principal</label><input name=credit placeholder="Minha função, ex. Direção e edição" maxlength=80><label>Vídeo MP4 (H.264) · envio total abaixo de 1 GB<input name=video type=file required accept="video/mp4"></label><label>Capa JPEG · preferência 16:9<input name=poster type=file required accept="image/jpeg"></label><button class=pill>Publicar vídeo</button></form>
@@ -49,8 +53,8 @@ function removeFilm(id){if(confirm('Excluir definitivamente este trabalho?'))sen
 <script>
 const list={{films|tojson}};
 for(const f of list){f.img='/media/'+f.id+'.jpg';f.src='/media/'+f.id+'.mp4'}
-for(const f of [{"id": "DatzpqitDna", "title": "Gustavinho Sanfoneiro", "category": 1, "credit": "@saopedrodesaojose"}, {"id": "DarzUOiu50e", "title": "Victor Santos", "category": 1, "credit": "@saopedrodesaojose"}, {"id": "DarrgF3ulCP", "title": "Seu Desejo", "category": 1, "credit": "@saopedrodesaojose"}, {"id": "DapJomWOgUp", "title": "Michele Andrade", "category": 1, "credit": "@saopedrodesaojose"}, {"id": "Dao7-0Atdpm", "title": "Jotapê", "category": 1, "credit": "@saopedrodesaojose"}, {"id": "DaoqIXENCqI", "title": "Walkyria Santos", "category": 2, "credit": "@saopedrodesaojose"}, {"id": "DYUX--LBV9j", "title": "Torneio do 3º BPM", "category": 2, "credit": "@pmsaojosedosabugi"}, {"id": "DSz1WYzDuvh", "title": "Natal em São José", "category": 2, "credit": "@pmsaojosedosabugi"}, {"id": "DacD-lOOrZf", "title": "Juarez", "category": 2, "credit": "@saopedrodesaomamede"}, {"id": "Dab3WIEt5cO", "title": "Vitória Freitas", "category": 3, "credit": "@saopedrodesaomamede"}, {"id": "Dadz3QbhMO6", "title": "Saulo Farra em São Mamede", "category": 3, "credit": "@saullofarra"}, {"id": "DaLBl2SxYDQ", "title": "Saulo Farra em Guarabira", "category": 3, "credit": "@saullofarra"}, {"id": "DaA-y-eRK5a", "title": "Saulo Farra em Alcantil", "category": 3, "credit": "@saullofarra"}, {"id": "DXPRAYODoEF", "title": "Vale FM • 32 anos", "category": 4, "credit": "@valefm1025"}, {"id": "DXacneZDkoQ", "title": "Faltam 9 dias", "category": 4, "credit": "@valefm1025"}, {"id": "DXj-x6kjnfJ", "title": "Faltam 5 dias", "category": 4, "credit": "@valefm1025"}, {"id": "DXrGZL4joXh", "title": "Sobe o drone", "category": 4, "credit": "@valefm1025"}]){
- f.img="/portfolio-media/"+f.id+".jpg"
+for(const f of [{"id": "DatzpqitDna", "title": "Aftermovie", "category": 1}, {"id": "DarzUOiu50e", "title": "Aftermovie", "category": 1}, {"id": "DarrgF3ulCP", "title": "Aftermovie", "category": 1}, {"id": "DapJomWOgUp", "title": "Aftermovie", "category": 1}, {"id": "Dao7-0Atdpm", "title": "Aftermovie", "category": 1}, {"id": "DaoqIXENCqI", "title": "Aftermovie", "category": 2}, {"id": "DYUX--LBV9j", "title": "Esporte", "category": 2}, {"id": "DSz1WYzDuvh", "title": "Aftermovie", "category": 2}, {"id": "DacD-lOOrZf", "title": "Aftermovie", "category": 2}, {"id": "Dab3WIEt5cO", "title": "Aftermovie", "category": 3}, {"id": "Dadz3QbhMO6", "title": "Aftermovie", "category": 3}, {"id": "DaLBl2SxYDQ", "title": "Aftermovie", "category": 3}, {"id": "DaA-y-eRK5a", "title": "Aftermovie", "category": 3}, {"id": "DXPRAYODoEF", "title": "Chamada", "category": 4}, {"id": "DXacneZDkoQ", "title": "Chamada", "category": 4}, {"id": "DXj-x6kjnfJ", "title": "Chamada", "category": 4}, {"id": "DXrGZL4joXh", "title": "Chamada", "category": 4}]){
+ f.img="/portfolio-media/"+f.id+".jpg?v=capas2"
  f.src="/portfolio-media/"+f.id+".mp4"
  list.push(f)
 }
@@ -99,7 +103,8 @@ for(const films of groups.values()){
   btn.innerHTML='<img alt="" loading="lazy"><span></span>'
   btn.firstChild.src=film.img
   btn.lastChild.textContent=film.title
-  btn.title=[film.title,film.credit].filter(Boolean).join(' · ')
+  btn.title=film.title
+  btn.setAttribute('aria-label',film.title+' · vídeo '+(i+1)+' de '+films.length)
   btn.setAttribute('aria-pressed',i===0)
   btn.onclick=()=>start(i)
   thumbs.append(btn)
